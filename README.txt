@@ -4,8 +4,8 @@
 
 https://github.com/StrangeQwarq/turbo-fiesta
 
-This is a silly little script to allow games to get faster over time.
-It's designed for Final Fantasy 5 but can work, to a limited degree
+This is a silly little Bizhawk script to allow games to get faster over 
+time. It's designed for Final Fantasy 5 but can work, to a limited degree
 with any game.
 
 This was made for my Turbo Fiesta stream where the game would increase
@@ -41,6 +41,9 @@ will take effect.
 The "Set Overlay Position" changes where on the screen the current speed percentage
 is disaplyed, based on the X and Y coordinate inputs. To remove the overlay
 entirely, enter a position that falls off screen, such as x: -100, y: -100.
+
+Bizhawk version 2.8 and newer is supported. Older versions may work, but have not
+been tested. If using the FF5 script, the gameboy advance version is needed.
 
 To load the script, open the Tools menu and select Lua Console.
 From the Lua Console window, open the Script menu and choose Open Script...
